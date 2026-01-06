@@ -1,0 +1,4 @@
+project_id = "mewgdidywdidmcvmsclm"
+
+[functions.analyze-forensics]
+verify_jwt = false
